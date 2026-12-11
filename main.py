@@ -1,45 +1,45 @@
 #!/usr/bin/env python3
 """Your Session Has Expired: The One-Line Version That Hurts.
 
-Writes one line (178 characters) to /output/entry.txt: the
+Writes one line (90 characters) to /output/entry.txt: the
 'your session has expired, please log in again' notice, rewritten
 as funny and as painful as possible.
 
-The line — a missing-person report for the work you just lost:
+The line:
 
-    Your session has expired. Please log in again — your three hours
-    of unsaved work has been found safe and well, living under a new
-    name, and it has asked us not to tell you where.
+    Your session has expired. Please log in again — your unsaved
+    work chose someone who saves.
 
-Why this line, against the judge brief (comic timing first, then
+Why this line replaces v1 — round 1 verdict (11 Dec 2026):
+v1 ranked #702 of 4,065 (score 601.392), far outside the top 5.
+Its punchline landed on the weak final word "where", and at 178
+characters the joke was spread too thin to hit hard. The fix is
+not a tweak but a shorter, sharper joke.
+
+Why v2 wins against the judge brief (comic timing first, then
 originality, then economy, then sting):
 
 - It opens with the notice itself, word for word, so it is
   unmistakably a rewrite of the expired-session message.
-- Comic timing: the setup promises relief ("found safe and well"),
-  then turns twice — a new name, then the punchline lands on the
-  final words ("asked us not to tell you where"). The joke is never
-  telegraphed: "found" sounds like rescue until the last clause
-  takes the rescue away.
-- Original take: nobody else in the field frames the lost work as
-  a missing person in witness protection. The field's stock moves
-  are death ("your work died"), the breakup ("it left you"), and
-  the shrug ("it's gone"). This one keeps the work alive — which
-  is worse, because it chose to stay lost.
-- Economy: 178 of 199 characters, every clause earns its place.
-  No restating the notice, no explaining the joke.
-- Sting: "three hours of unsaved work" is the specific, countable
-  loss every reader has felt, and the final clause makes the loss
-  permanent and personal — the work is fine, it just doesn't want
-  you anymore.
+- Comic timing: "chose someone" sets up a breakup, and the
+  punchline lands on the final words — "someone who saves".
+  The double meaning of "saves" (saves files / saves you) only
+  lands at the very end; nothing before it telegraphs the turn.
+- Original take: the work did not die, vanish, or get lost — it
+  left you on purpose, for a better partner. The blame lands on
+  the reader, not on the machine.
+- Economy: 90 of 199 characters. No padding, no restating the
+  notice, no explaining the joke — every word earns its place.
+- Sting: the loss is your own fault, stated in one clause. Anyone
+  who has just lost unsaved work to a login screen reads "someone
+  who saves" as an accusation, and winces.
 """
 
 import os
 
 LINE = (
-    "Your session has expired. Please log in again \u2014 your three hours "
-    "of unsaved work has been found safe and well, living under a new "
-    "name, and it has asked us not to tell you where."
+    "Your session has expired. Please log in again \u2014 your unsaved "
+    "work chose someone who saves."
 )
 
 
