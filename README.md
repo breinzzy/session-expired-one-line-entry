@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/breinzzy/session-expired-one-line-entry/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 [![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/breinzzy/session-expired-one-line-entry/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 
-Your Session Has Expired: The One-Line Version That Hurts — one line, 90 characters: "Your session has expired. Please log in again — your unsaved work chose someone who saves."
+Your Session Has Expired: The One-Line Version That Hurts — one line, 144 characters: "Your session has expired. We remembered your password, your device, and your cookie choices. Your three hours of work, we protected by deleting."
 
-The line is a breakup with a punchline: the unsaved work did not die or get lost, it left you on purpose, for someone who saves. v1 ("found safe and well", 178 characters) ranked #702 of 4,065 in round 1 — its punchline landed on the weak final word "where" and the joke was spread too thin. v2 is shorter and sharper: "chose someone" sets up the breakup, and the double meaning of "saves" lands only on the final words.
+The line is about selective memory: the system proudly remembers your password, your device, and your cookie choices — everything that serves it — while the three hours of work that served you were "protected by deleting", the punchline landing on the final word. v1 ("found safe and well", 178 characters) ranked #702 of 4,065 in round 1; v2 ("someone who saves", 90 characters) ranked #1,251 of 5,390 in round 2 — the abstract breakup framing lost to v1's concrete loss. v3 keeps the concrete loss and changes the framing entirely to the security hypocrisy every user has lived.
 
 ## Run it
 
